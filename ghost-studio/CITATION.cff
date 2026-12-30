@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or adapt Ghost Studio, please credit it like this."
+title: "Ghost Studio"
+type: software
+authors:
+  - given-names: Federico
+    family-names: Vietti
+    alias: effe-exe
+repository-code: "https://github.com/effe-exe/ghost-studio"
+license: CC-BY-4.0
+abstract: "Ghost Studio (formerly app-studio): a Claude Code skill that runs an unseen design studio, taking a product from brief to shipped build with credited references from ui-catalogue: research, art direction, a Figma file, a coded prototype, polish, QA and a graded, ship-ready repo."
+keywords:
+  - claude
+  - claude-code
+  - skill
+  - design
+  - figma
+  - ux
+  - prototyping
+  - design-references
